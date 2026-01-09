@@ -1,0 +1,1 @@
+require(game.ReplicatedFirst.LoadingGui).Show();

@@ -1,0 +1,7 @@
+return function(_) --[[ Line: 2 ]] --[[ Name: getCost ]]
+    return {
+        Category = "Eggs", 
+        Type = "Brick", 
+        Amount = 300
+    };
+end;

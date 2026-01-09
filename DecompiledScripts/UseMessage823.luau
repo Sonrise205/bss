@@ -1,0 +1,25 @@
+local l_Value_0 = script.Parent:WaitForChild("CostAmount").Value;
+local v1 = l_Value_0 .. " Ticket";
+if l_Value_0 > 1 then
+    v1 = v1 .. "s";
+end;
+v1 = v1 .. " to Use the " .. script.Parent.Name;
+local v2 = "Spend " .. v1;
+local v3 = "You need " .. v1;
+return function() --[[ Line: 13 ]] --[[ Name: getMsg ]]
+    -- upvalues: l_Value_0 (copy), v2 (copy), v3 (copy)
+    local v4 = require(game.ReplicatedStorage.ClientStatCache):Get();
+    if not v4 then
+        return "";
+    else
+        local l_Ticket_0 = v4.Eggs.Ticket;
+        if l_Ticket_0 == nil then
+            l_Ticket_0 = 0;
+        end;
+        if l_Value_0 <= l_Ticket_0 then
+            return v2, nil, false;
+        else
+            return v3, "Red", true;
+        end;
+    end;
+end;

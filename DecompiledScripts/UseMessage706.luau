@@ -1,0 +1,3 @@
+return function() --[[ Line: 2 ]] --[[ Name: getMsg ]]
+    return "You need 5 Bees to Pass", nil, true;
+end;
